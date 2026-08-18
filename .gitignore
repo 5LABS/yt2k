@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+
+# uv
+.uv/
+
+# Local env / secrets
+.env
+.env.local
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Whisper model weights and Core ML encoders (large, fetched or built on demand)
+models/
+ggml-*.bin
+*.mlmodelc/
+
+# Local scratch output — real output goes to ~/knowledge/youtube/
+out/
+scratch/
+
+# macOS
+.DS_Store

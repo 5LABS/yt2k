@@ -1,0 +1,70 @@
+[project]
+name = "yt2k"
+version = "0.1.0"
+description = "Turn YouTube videos into a searchable local knowledge base: transcript, deduplicated frame descriptions, and synthesized notes."
+requires-python = ">=3.11"
+# whisper.cpp and ffmpeg are external binaries invoked as subprocesses (D16),
+# deliberately not Python dependencies. Do not re-add pywhispercpp.
+dependencies = [
+    "yt-dlp>=2026.1.1",
+    "anthropic>=0.116.0",
+    "pillow>=11.0.0",
+    "imagehash>=4.3.1",
+    "pyyaml>=6.0.2",
+    "typer>=0.15.0",
+    "rich>=13.9.0",
+    # Validates structured-output responses at the client boundary (llm.py), so a
+    # malformed model response raises before it can be templated into markdown.
+    "jsonschema>=4.23.0",
+]
+
+[project.optional-dependencies]
+# On-screen text via Apple's Vision framework (src/yt2k/ocr.py). Optional and
+# macOS-only: `ocr.extract` returns None without it and the pipeline runs with
+# the text field empty, so a Linux checkout still works.
+ocr = [
+    "pyobjc-framework-Vision>=10.3",
+    "pyobjc-framework-Quartz>=10.3",
+]
+
+[project.scripts]
+yt2k = "yt2k.cli:app"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.9.0",
+    "pytest>=8.3.0",
+    # numpy is imagehash's own requirement; pinned here too because the frame
+    # fixtures assert on hash distances and a missing numpy fails obscurely.
+    "numpy>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/yt2k"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+# --strict-markers: a typo'd marker is an error, not a silently-unfiltered test.
+# The deselection is the D-testing rule written as config: nothing that costs
+# money or touches the network runs unless you ask for it by name.
+addopts = "--strict-markers --strict-config -ra -m 'not api and not network'"
+markers = [
+    "api: makes a real, billable Anthropic API call. Deselected by default; run with `-m api`.",
+    "network: reaches the public internet (yt-dlp, caption fetch). Deselected by default; run with `-m network`.",
+    "slow: needs a local heavy binary (whisper-cli, ffmpeg over real media). Runs by default; skip with `-m 'not slow'`.",
+]
+# Warnings are deliberately *not* escalated to errors. This file is frozen for
+# the rest of the build, so a test failing on a warning raised inside yt-dlp or
+# ffmpeg's Python bindings would be unfixable by the agent that hit it.

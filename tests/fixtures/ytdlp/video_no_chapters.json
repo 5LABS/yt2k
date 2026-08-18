@@ -1,0 +1,671 @@
+{
+ "_has_drm": null,
+ "_type": "video",
+ "_version": {
+  "current_git_head": null,
+  "release_git_head": "997fa140840a08df3938b40da470c78049fef1f6",
+  "repository": "yt-dlp/yt-dlp",
+  "version": "2026.07.04"
+ },
+ "abr": 128.93,
+ "acodec": "opus",
+ "age_limit": 0,
+ "aspect_ratio": 1.78,
+ "asr": 48000,
+ "audio_channels": 2,
+ "automatic_captions": {
+  "de": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=json3&tlang=de"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv1&tlang=de"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv2&tlang=de"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv3&tlang=de"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=ttml&tlang=de"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srt&tlang=de"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "German",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=vtt&tlang=de"
+   }
+  ],
+  "en": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=vtt"
+   }
+  ],
+  "en-orig": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "English (Original)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=vtt"
+   }
+  ],
+  "es": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=json3&tlang=es"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv1&tlang=es"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv2&tlang=es"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv3&tlang=es"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=ttml&tlang=es"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srt&tlang=es"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "Spanish",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=vtt&tlang=es"
+   }
+  ],
+  "fr": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=json3&tlang=fr"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv1&tlang=fr"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv2&tlang=fr"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv3&tlang=fr"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=ttml&tlang=fr"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srt&tlang=fr"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "French",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=vtt&tlang=fr"
+   }
+  ],
+  "ja": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=json3&tlang=ja"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv1&tlang=ja"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv2&tlang=ja"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srv3&tlang=ja"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=ttml&tlang=ja"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=srt&tlang=ja"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&kind=asr&lang=en&fmt=vtt&tlang=ja"
+   }
+  ]
+ },
+ "availability": "public",
+ "average_rating": null,
+ "categories": [
+  "Music"
+ ],
+ "channel": "Rick Astley",
+ "channel_follower_count": 4530000,
+ "channel_id": "UCuAXFkgsw1L7xaCfnd5JJOw",
+ "channel_is_verified": true,
+ "channel_url": "https://www.youtube.com/channel/UCuAXFkgsw1L7xaCfnd5JJOw",
+ "chapters": null,
+ "comment_count": 2400000,
+ "creators": null,
+ "description": "The official video for “Never Gonna Give You Up” by Rick Astley. \n\nNever: The Autobiography 📚 OUT NOW! \nFollow this link to get your copy and listen to Rick’s ‘Never’ playlist ❤️ #RickAstleyNever\nhttps://linktr.ee/rickastleynever\n\n“Never Gonna Give You Up” was a global smash on its release in July 1987, topping the charts in 25 countries including Rick’s native UK and the US Billboard Hot 100.  It also won the Brit Award for Best single in 1988. Stock Aitken and Waterman wrote and produced the track which was the lead-off single and lead track from Rick’s debut LP “Whenever You Need Somebody”.  The album was itself a UK number one and would go on to sell over 15 million copies worldwide.\n\nThe legendary video was directed by Simon West – who later went on to make Hollywood blockbusters such as Con Air, Lara Croft – Tomb Raider and The Expendables 2.  The video passed the 1bn YouTube views milestone on 28 July 2021.\n\nSubscribe to the official Rick Astley YouTube channel: https://RickAstley.lnk.to/YTSubID\n\nFollow Rick Astley:\nFacebook: https://RickAstley.lnk.to/FBFollowID \nTwitter: https://RickAstley.lnk.to/TwitterID \nInstagram: https://RickAstley.lnk.to/InstagramID \nWebsite: https://RickAstley.lnk.to/storeID \nTikTok: https://RickAstley.lnk.to/TikTokID\n\nListen to Rick Astley:\nSpotify: https://RickAstley.lnk.to/SpotifyID \nApple Music: https://RickAstley.lnk.to/AppleMusicID \nAmazon Music: https://RickAstley.lnk.to/AmazonMusicID \nDeezer: https://RickAstley.lnk.to/DeezerID \n\nLyrics:\nWe’re no strangers to love\nYou know the rules and so do I\nA full commitment’s what I’m thinking of\nYou wouldn’t get this from any other guy\n\nI just wanna tell you how I’m feeling\nGotta make you understand\n\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\n\nWe’ve known each other for so long\nYour heart’s been aching but you’re too shy to say it\nInside we both know what’s been going on\nWe know the game and we’re gonna play it\n\nAnd if you ask me how I’m feeling\nDon’t tell me you’re too blind to see\n\nNever gonna give you up\nNever gonna let you down\nNever gonna run around and desert you\nNever gonna make you cry\nNever gonna say goodbye\nNever gonna tell a lie and hurt you\n\n#RickAstley #NeverGonnaGiveYouUp #WheneverYouNeedSomebody #OfficialMusicVideo",
+ "display_id": "dQw4w9WgXcQ",
+ "duration": 213,
+ "duration_string": "3:33",
+ "dynamic_range": "SDR",
+ "epoch": 1786973401,
+ "ext": "webm",
+ "extractor": "youtube",
+ "extractor_key": "Youtube",
+ "filesize_approx": 243768398,
+ "format": "401 - 3840x2160 (2160p)+251 - audio only (medium)",
+ "format_id": "401+251",
+ "format_note": "2160p+medium",
+ "fps": 25,
+ "fulltitle": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
+ "height": 2160,
+ "id": "dQw4w9WgXcQ",
+ "is_live": false,
+ "language": "en",
+ "like_count": 19337620,
+ "live_status": "not_live",
+ "media_type": "video",
+ "original_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+ "playable_in_embed": true,
+ "playlist": null,
+ "playlist_index": null,
+ "protocol": "https+https",
+ "release_timestamp": null,
+ "release_year": null,
+ "requested_subtitles": null,
+ "resolution": "3840x2160",
+ "stretched_ratio": null,
+ "subtitles": {
+  "de-DE": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "German (Germany)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=de-DE&fmt=vtt"
+   }
+  ],
+  "en": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "English",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=en&fmt=vtt"
+   }
+  ],
+  "es-419": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "Spanish (Latin America)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=es-419&fmt=vtt"
+   }
+  ],
+  "ja": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "Japanese",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=ja&fmt=vtt"
+   }
+  ],
+  "pt-BR": [
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "json3",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=json3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv1",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=srv1"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv2",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=srv2"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srv3",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=srv3"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "ttml",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=ttml"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "srt",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=srt"
+   },
+   {
+    "__yt_dlp_client": "android_vr",
+    "ext": "vtt",
+    "impersonate": true,
+    "name": "Portuguese (Brazil)",
+    "url": "https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&ei=2QyDatLvErinp-oP1sDawAs&caps=asr&opi=112496729&xoaf=5&xowf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1786998601&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=D934B40CAF0B1F2224C155164783F1AE02C6C323.612CB290CCD250F3B600B054991D94BE1EA98397&key=yt8&lang=pt-BR&fmt=vtt"
+   }
+  ]
+ },
+ "tags": [
+  "rick astley",
+  "Never Gonna Give You Up",
+  "nggyu",
+  "never gonna give you up lyrics",
+  "rick rolled",
+  "Rick Roll",
+  "rick astley official",
+  "rickrolled",
+  "Fortnite song",
+  "Fortnite event",
+  "Fortnite dance",
+  "fortnite never gonna give you up",
+  "rick roll",
+  "rickrolling",
+  "rick rolling",
+  "never gonna give you up",
+  "80s music",
+  "rick astley new",
+  "animated video",
+  "rickroll",
+  "meme songs",
+  "never gonna give u up lyrics",
+  "Rick Astley 2022",
+  "never gonna let you down",
+  "animated",
+  "rick rolls 2022",
+  "never gonna give you up karaoke"
+ ],
+ "tbr": 9153.888,
+ "thumbnail": "https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+ "timestamp": 1256453853,
+ "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
+ "upload_date": "20091025",
+ "uploader": "Rick Astley",
+ "uploader_id": "@RickAstleyYT",
+ "uploader_url": "https://www.youtube.com/@RickAstleyYT",
+ "vbr": 9024.958,
+ "vcodec": "av01.0.12M.08",
+ "view_count": 1805050255,
+ "was_live": false,
+ "webpage_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+ "webpage_url_basename": "watch",
+ "webpage_url_domain": "youtube.com",
+ "width": 3840
+}
